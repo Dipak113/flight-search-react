@@ -1,0 +1,6 @@
+{
+  "name": "Flight Search & Management Hub",
+  "description": "Full-stack flight search and airport management platform with MongoDB, Mongoose, Express, and React dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
